@@ -3,13 +3,14 @@ import Job from '@/lib/models/Job';
 import Link from 'next/link';
 import { SearchX, MapPin, Briefcase, Clock, ChevronRight, Filter, Star, Calendar } from 'lucide-react';
 import { getServerSession } from 'next-auth';
-import { authOptions } from '@/app/api/auth/[...nextauth]/route';
+import { authOptions } from '@/lib/auth-options';
 
 export default async function PhysicianJobsPage({
-  searchParams,
+  searchParams: incomingSearchParams,
 }: {
-  searchParams: { [key: string]: string | undefined }
+  searchParams: Promise<{ [key: string]: string | undefined }>
 }) {
+  const searchParams = await incomingSearchParams;
   const session = await getServerSession(authOptions);
   const role = (session?.user as any)?.role;
 

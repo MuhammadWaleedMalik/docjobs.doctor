@@ -3,7 +3,7 @@ import Job from '@/lib/models/Job';
 import Link from 'next/link';
 import { SearchX, MapPin, Briefcase, Clock, ChevronRight } from 'lucide-react';
 import { getServerSession } from 'next-auth';
-import { authOptions } from '@/app/api/auth/[...nextauth]/route';
+import { authOptions } from '@/lib/auth-options';
 
 export default async function LocumTenensJobsPage() {
   const session = await getServerSession(authOptions);
