@@ -38,7 +38,7 @@ export default function ContactPage() {
                   </div>
                   <h3 className="font-bold text-gray-900 text-lg mb-1">Email Support</h3>
                   <p className="text-gray-500 text-sm mb-3">We aim to reply within 24 hours</p>
-                  <p className="font-bold text-[#015C92] text-lg">support@doccafe.com</p>
+                  <p className="font-bold text-[#015C92] text-lg">docjobs@info.com</p>
                </div>
 
                <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 items-center flex flex-col text-center hover:shadow-md transition">
