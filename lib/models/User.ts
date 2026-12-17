@@ -5,13 +5,7 @@ const UserSchema = new Schema(
     name: { type: String, required: true },
     email: { type: String, required: true, unique: true },
     password: { type: String, required: true },
-    phone: { type: String },
-    age: { type: Number },
-    profession: { type: String },
-    company: { type: String },
-    experience: { type: Number },
     country: { type: String },
-    city: { type: String },
     role: {
       type: String,
       enum: ['job_seeker', 'employer', 'admin'],
