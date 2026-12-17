@@ -1,3 +1,5 @@
+'use client';
+
 import TopBar from '@/components/layout/TopBar';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
@@ -29,7 +31,7 @@ export default function ContactPage() {
                   </div>
                   <h3 className="font-bold text-gray-900 text-lg mb-1">Call Us</h3>
                   <p className="text-gray-500 text-sm mb-3">Mon-Fri from 8am to 6pm EST</p>
-                  <p className="font-bold text-[#015C92] text-xl">+1 (800) 555-DOCS</p>
+                  <p className="font-bold text-[#015C92] text-xl">12345678</p>
                </div>
                
                <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 items-center flex flex-col text-center hover:shadow-md transition">
