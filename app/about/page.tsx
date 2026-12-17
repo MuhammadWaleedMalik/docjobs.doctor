@@ -13,7 +13,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="text-center mb-16">
-            <h1 className="text-5xl font-black text-[#012E4A] mb-4">About DocCafe</h1>
+            <h1 className="text-5xl font-black text-[#012E4A] mb-4">About DocJobs</h1>
             <p className="text-xl text-gray-500 max-w-3xl mx-auto leading-relaxed">
                The premier network dedicated entirely to matching elite healthcare professionals with top-tier medical facilities nationwide.
             </p>
@@ -24,7 +24,7 @@ export default function AboutPage() {
                  <div className="p-12 md:p-16 flex flex-col justify-center">
                     <h2 className="text-3xl font-bold text-[#015C92] mb-6">Our Mission</h2>
                     <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                       At DocCafe, we believe that the foundation of exceptional patient care begins with correctly matching medical talent to the right clinical environment. We stream-line the complex hiring process in the healthcare sector, allowing physicians, advanced practice providers, and healthcare employers to connect seamlessly.
+                       At DocJobs, we believe that the foundation of exceptional patient care begins with correctly matching medical talent to the right clinical environment. We stream-line the complex hiring process in the healthcare sector, allowing physicians, advanced practice providers, and healthcare employers to connect seamlessly.
                     </p>
                     <ul className="space-y-4">
                        <li className="flex items-center gap-3 text-gray-700 font-medium">

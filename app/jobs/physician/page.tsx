@@ -206,7 +206,7 @@ export default async function PhysicianJobsPage({
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-2">
                    <p className="text-xs text-gray-600">
-                     Search "{jobs.length} {searchParams.occupation || 'Physician'} Jobs" on DocCafe
+                     Search "{jobs.length} {searchParams.occupation || 'Physician'} Jobs" on DocJobs
                    </p>
                 </div>
                 <div className="flex items-center gap-4 text-xs font-bold text-[#4B93E6]">
@@ -259,7 +259,7 @@ export default async function PhysicianJobsPage({
                               {job.title} in {job.location?.city || 'Any City'}, {job.location?.state || 'Any State'} 
                               {(job.salaryMin && job.salaryMax) ? ` - Make $${job.salaryMin}/hr - $${job.salaryMax}/hr` : ''}
                             </h3>
-                            <p className="text-xs text-gray-800 font-medium mt-1">{job.employerName || 'DocCafe Partner'}</p>
+                            <p className="text-xs text-gray-800 font-medium mt-1">{job.employerName || 'DocJobs Partner'}</p>
                          </div>
                          <div className="flex items-center gap-1 text-[10px] uppercase font-bold tracking-wider text-[#4B93E6]">
                            <Star className="w-3 h-3 fill-current" /> Featured Job

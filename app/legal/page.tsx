@@ -46,7 +46,7 @@ export default function ResourcePage() {
                    <h2 className="text-2xl font-bold text-gray-900">Terms of Use (Mock)</h2>
                 </div>
                 <div className="prose max-w-none text-gray-600 space-y-4">
-                   <p>By registering on the DocCafe platform either as a Job Seeker or an Employer, you agree to abide by safe-recruiting protocols.</p>
+                   <p>By registering on the DocJobs platform either as a Job Seeker or an Employer, you agree to abide by safe-recruiting protocols.</p>
                    <ul className="list-disc pl-5 space-y-2 font-medium">
                       <li>Employers must possess active hiring licenses and true intents when posting roles.</li>
                       <li>Spamming applicants or running fraudulent clinical networks will result in permanent Admin banning.</li>

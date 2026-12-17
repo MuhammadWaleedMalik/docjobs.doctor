@@ -34,7 +34,7 @@ export default function Header() {
           <div className="flex items-center gap-2">
             <Link href="/" className="flex items-center gap-2">
               <Stethoscope className="w-8 h-8 text-[#015C92]" />
-              <span className="text-2xl font-bold text-[#012E4A]">DocCafe</span>
+              <span className="text-2xl font-bold text-[#012E4A]">DocJobs</span>
             </Link>
           </div>
 

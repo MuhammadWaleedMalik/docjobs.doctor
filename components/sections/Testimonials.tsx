@@ -1,7 +1,7 @@
 const testimonials = [
   {
     quote:
-      'DocCafe has been a trusted resource for our physician recruiting for over 8 years. We count on DocCafe to deliver the best candidate pool of physicians and advanced practice providers.',
+      'DocJobs has been a trusted resource for our physician recruiting for over 8 years. We count on DocJobs to deliver the best candidate pool of physicians and advanced practice providers.',
     author: 'Tenet Healthcare',
   },
   {
@@ -11,7 +11,7 @@ const testimonials = [
   },
   {
     quote:
-      'DocCafe has been a trusted part of our physician recruitment strategy. The extensive candidate database and easy-to-use platform makes it easy to find the right candidates.',
+      'DocJobs has been a trusted part of our physician recruitment strategy. The extensive candidate database and easy-to-use platform makes it easy to find the right candidates.',
     author: 'Ridgecrest Regional Health',
   },
 ];

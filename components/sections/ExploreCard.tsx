@@ -17,7 +17,7 @@ export default function ExploreCard() {
             The #1 Site for Doctor Jobs and Advanced Practice Opportunities
           </h2>
           <p className="text-gray-700 mb-4">
-            DocCafe is the premier recruitment marketplace for physicians and advanced practice
+            DocJobs is the premier recruitment marketplace for physicians and advanced practice
             providers to help you advance your healthcare career.
           </p>
         </div>

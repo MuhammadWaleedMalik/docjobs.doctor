@@ -71,7 +71,7 @@ export default function DashboardLayout({
         <div className="h-full flex flex-col pt-6 pb-4 overflow-y-auto">
           <div className="flex items-center flex-shrink-0 px-6 mb-8">
             <h1 className="text-xl font-black tracking-tight text-white flex flex-col">
-               <span className="text-sky-400">DocCafe</span>
+               <span className="text-sky-400">DocJobs</span>
                <span className="text-sm font-semibold text-slate-400 mt-0.5 tracking-wider uppercase">
                  {role.replace('_', ' ')} Portal
                </span>

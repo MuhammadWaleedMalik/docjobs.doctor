@@ -37,6 +37,8 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={inter.className}>
+        <div data-domain-logo={true} style={{padding:"8px clamp(12px, 4vw, 56px)",borderBottom:"1px solid #d9dde3",background:"#fbfcfd",color:"#161d25"}}><a href="/" aria-label="docjobs.doctor home" style={{display:"inline-flex",alignItems:"center",gap:8,color:"inherit",fontWeight:700,textDecoration:"none"}}><img src="/docjobs.png" alt="" width="32" height="32" style={{objectFit:"contain"}} />docjobs.doctor</a></div>
+        
         <Providers>
           {children}
           <Toaster position="top-right" />
