@@ -1,24 +1,12 @@
-import { withAuth } from "next-auth/middleware";
+import { getToken } from "next-auth/jwt";
+import { NextResponse, type NextRequest } from "next/server";
 
-export default withAuth({
-  pages: {
-    signIn: '/auth/login',
-  },
-});
+export async function middleware(request: NextRequest) {
+  if (await getToken({ req: request })) return NextResponse.next();
+  const origin = process.env.NEXTAUTH_URL || request.nextUrl.origin;
+  const signIn = new URL("/auth/login", origin);
+  signIn.searchParams.set("callbackUrl", request.nextUrl.pathname + request.nextUrl.search);
+  return NextResponse.redirect(signIn);
+}
 
-export const config = {
-  matcher: [
-    /*
-     * Match all request paths except for the ones starting with:
-     * - api (API routes)
-     * - _next/static (static files)
-     * - _next/image (image optimization files)
-     * - favicon.ico (favicon file)
-     * - auth/login
-     * - auth/signup
-     * - about-us
-     * - contact-us
-     */
-    '/((?!api|_next/static|_next/image|favicon.ico|auth/login|auth/signup|about-us|contact-us).*)',
-  ],
-};
+export const config = { matcher: ["/dashboard/:path*"] };
