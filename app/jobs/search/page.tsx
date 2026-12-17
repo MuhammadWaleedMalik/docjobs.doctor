@@ -1,11 +1,12 @@
 'use client';
+import { Suspense as SearchSuspense } from "react";
 
 import { useEffect, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { Loader2, MapPin, Briefcase, Clock, ChevronRight, SearchX } from 'lucide-react';
 
-export default function GlobalSearchResults() {
+function SearchResults() {
   const searchParams = useSearchParams();
   const keyword = searchParams.get('keyword');
   const location = searchParams.get('location');
@@ -113,4 +114,8 @@ export default function GlobalSearchResults() {
          )}
     </div>
   );
+}
+
+export default function GlobalSearchResults() {
+  return <SearchSuspense fallback={null}><SearchResults /></SearchSuspense>;
 }
