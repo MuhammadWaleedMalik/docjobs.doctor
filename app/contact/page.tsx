@@ -73,7 +73,7 @@ export default function ContactPage() {
                   
                   <div className="space-y-2">
                      <label className="text-sm font-semibold text-gray-700">Email Address</label>
-                     <input type="email" className="w-full bg-gray-50 border border-gray-200 rounded-xl p-4 focus:ring-2 focus:ring-[#015C92] focus:bg-white outline-none transition" placeholder="john.smith@hospital.org" />
+                     <input type="email" className="w-full bg-gray-50 border border-gray-200 rounded-xl p-4 focus:ring-2 focus:ring-[#015C92] focus:bg-white outline-none transition" placeholder="contact@docjobs.invalid" />
                   </div>
 
                   <div className="space-y-2">
